@@ -1,0 +1,77 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+    font-family: arial;
+    font-weight: 600;
+    text-decoration: none;
+}
+.container
+{
+    height: 150vh;
+    width: 100vw;
+    /* background-color: #dadada; */
+    background-image:linear-gradient(cyan,pink) ;
+}
+.title
+{
+    visibility: hidden;
+    transition: all 1s;
+}
+.nav
+{
+    /* width: 300px; */
+    width: 60px;
+    height: 800px;
+    background-color: rgb(15, 15, 15);
+    position: relative;
+    left: 100px;
+    top:50px;
+    border-radius:40px;
+    transition: all 1s;
+    overflow: hidden;
+}
+.menu
+{
+    /* background-color: yellow; */
+    height: 90%;
+    list-style: none;
+    position: relative;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+}
+.menu li
+{
+    display: flex;
+    width: 300px;
+}
+.menu li ion-icon
+{
+    font-size: 20px;
+    
+    position: relative;
+    top: 3px;
+    margin-right: 20px;
+}
+
+
+
+.menu li:first-child ion-icon
+{
+    color: rgb(0, 187, 255);
+    font-size: 30px;
+}
+
+.nav:hover
+{
+    width: 300px;
+}
+.nav:hover .title
+{
+    visibility: visible;
+}

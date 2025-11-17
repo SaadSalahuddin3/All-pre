@@ -1,0 +1,168 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container
+{
+    transition: 8s all;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    /* background-image: url(images/stadium.jpg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+.container:hover
+{
+    background-color: burlywood
+}
+h1{
+    transition: 1s all;
+}
+h1:hover{
+    color: rgb(5, 177, 177);
+    letter-spacing: 3px;
+    font-size: 50px;
+}
+.row1
+{
+    border-bottom: 1px solid black;
+    row-gap: 40px;
+    width: 100%;
+    height:60px;
+    display: flex;
+    justify-content: center;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+.row2
+{
+    
+    border-bottom: 1px solid black;
+    row-gap: 40px;
+    width: 100%;
+    height:60px;
+    display: flex;
+    justify-content: center;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+.row2 button:hover
+{
+    background-color: black;
+    color: antiquewhite;
+}
+.row2 button
+{
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    font-size: 16px;
+}
+.row3
+{
+    
+    border-bottom: 1px solid black;
+    row-gap: 40px;
+    width: 100%;
+    height:60px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.row4
+{
+    display: flex;
+    justify-content: center;
+    height: 50%;
+}
+.row3 button
+{
+    border-radius: 40px;
+    width: 100px;
+    height: 40px;
+}
+.row2 input
+{
+    width:500px;
+    height: 30px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.row3 input
+{
+    padding: 6px;
+    width: 180px;
+    border-radius: 10px;
+}
+.row4 table
+{
+    justify-self: center;
+    width: 80%;
+    /* background-color: blue; */
+    height: 40%;
+}
+.box
+{
+    border: 3px solid linen;
+    box-shadow: 0px 0px 20px;
+ /* background-color: aqua; */
+ height: 70%;
+ width: 90%;
+ display: flex;
+ flex-direction: column;
+ border-radius: 100px;
+ justify-content: space-around;
+ background-color: #dadadada
+ ;
+}
+.addBtn
+{
+    background-color: rgb(51, 218, 51);
+    box-shadow: 0px 0px 5px;
+    border: none;
+}
+.addBtn:hover{
+    color: antiquewhite;
+    background-color: rgb(7, 92, 7);
+}
+.showBtn
+{
+    background-color: rgb(217, 45, 45);
+    box-shadow: 0px 0px 5px;
+    border: none;
+}
+.showBtn:hover
+{
+    color: antiquewhite;
+    background-color: rgb(255, 0, 0);
+}
+p
+{
+    color:black;
+    font-size: larger;
+}
+input:hover{
+    border: 2px solid burlywood;
+}
+
+table tr td
+{
+    text-align: center   ;
+}
+.deletbtn
+{
+    width: 50px;
+    height: 20px;
+    border-radius: 20px;
+    border: none;
+}
+.deletbtn:hover
+{
+    background-color: black;
+    color: bisque;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <style>
+        .b1 {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            position: absolute;
+            /* Position absolute m element apna top browser ki starting se leta h 
+            jabki relative element jaha hota h vah se starting leta h  */
+            top: 0px;
+            left: 0px;
+            z-index: 2;
+        }
+
+        /* z-index is used for make the element show first by giving the the bigest number */
+
+        .b2 {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            position: absolute;
+            top: 300px;
+            left: 0px;
+            padding-left: 10px;
+            z-index: 99999999999;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="b1"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa ullam libero aperiam inventore
+        praesentium sequi ut. Est dolores at assumenda ducimus ipsum consequatur optio quae, quas sed ad totam
+        blanditiis.
+    </div>
+    <div class="b2">
+        <h2>
+            Uchiha
+        </h2>
+    </div>
+</body>
+
+</html>

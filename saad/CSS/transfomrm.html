@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .box
+        {
+            width: 200px;
+            border-bottom:4px solid yellow;
+            height: 200px;
+            background-color: blue;
+            transition: 1s all;
+        }
+        .box:hover
+        {
+            transform: rotateX(180deg);
+        }
+        .box1
+        {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: 1s all;
+            border-left: 4px solid yellow;
+        }
+        .box1:hover
+        {
+            transform: rotateY(180deg);
+        }
+        .box2
+        {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+            border-left:4px solid yellow ;
+            transition: 1s all;
+        }
+        .box2:hover
+        {
+            transform: rotateZ(180deg);
+        }
+        body
+        {
+            display: flex;
+            justify-content: space-around ;
+            align-items: center;
+        }
+        .f
+        {
+            display: flex;
+            align-items: center;
+            height: 100vh;
+        }
+        .box4
+        {
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            transition: 1s all;
+        }
+        .box4:hover
+        {
+            transform: rotateZ(180deg)scale(2);
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="box1"></div>
+    <div class="box2"></div>
+        <div class="box4"></div>
+    
+</body>
+</html>

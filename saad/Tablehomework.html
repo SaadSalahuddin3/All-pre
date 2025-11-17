@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>Tableform</title>
+    <style>
+        body
+        {
+            background-color: black;
+            color: azure;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+    <h1>FakeForm</h1>
+    <marquee behavior="" direction="up" >
+        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, quos eius et veritatis officiis magnam id tenetur quisquam perferendis molestias animi facere consectetur quis assumenda distinctio sed dolore quasi sunt.</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate soluta, pariatur odit nobis quaerat quod suscipit blanditiis quia alias est, molestias totam, laboriosam voluptas cum harum laborum optio sint numquam.</p>
+    </marquee>
+    <table border="4" cellpading="10" align="center">
+        <thead>
+            <tr><th colspan="2">Info</th></tr>
+            <tr>
+                <th>Enter your name</th>
+                <th><input type="text" name="Username" ></th>
+            </tr>
+            <tr>
+                <th>Enter your number</th>
+                <th><input type="number" name="contact"></th>
+            </tr>
+            <tr>
+                <th>Enter your email</th>
+                <th><input type="text" name="email"></th>
+            </tr>
+            <tr>
+                <th>Enter your password</th>
+                <th><input type="password" name="password"></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Enter gender</th>
+                <td> <input type="radio" name="gender" value="male">Male <input type="radio" name="gender" value="female">Female</td>
+            </tr>
+            <tr>
+                
+                    <th>Enter cast</th>
+                    <td> <select name="cast">
+                        <option value="General">General</option>
+                        <option value="Obc">Obc</option>
+                        <option value="St">St</option>
+                        <option value="Sc">Sc</option>
+                    </select></td>
+                
+            </tr>
+            <tr>
+                <th>Enter your hobby</th>
+                <td>
+                    <input type="checkbox" value="Football">Football <br/>
+                    <input type="checkbox" value="Listening Music">Listening Music <br>
+                    <input type="checkbox" value="Reading Books">Reading Books
+                </td>
+            </tr>
+                <tr >
+                    <td colspan="2" align="center"> <input type="submit" value="submit"></td>
+                </tr>
+        </tbody>
+    </table>
+    
+</body>
+
+</html>

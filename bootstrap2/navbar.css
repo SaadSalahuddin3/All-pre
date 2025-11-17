@@ -1,0 +1,56 @@
+/* img
+{
+    width: 200px;
+    height: 100px;
+}
+.nav-link
+{
+    border-radius: 20px;
+}
+.nav-link:hover
+{
+    background-color: brown;
+    color: azure;
+}
+.active
+{
+    background-color: brown;
+} */
+
+body{
+    height: 200vh;
+}
+.navbar
+{
+    background-color: aqua;
+    padding-top:0px ;
+    padding-bottom:0px ;
+    
+    
+}
+.nav-item
+{
+    position: relative;
+    top: 0px;
+}
+.navbar .nav-link
+{
+    font-size: 18px;
+}
+.navbar-brand
+{
+    position: relative;
+    left: 20px;
+    top: 5px;
+}
+
+
+.navbar .nav-link:hover{
+    background-color: brown;
+    color: bisque;
+}
+.active
+{
+    background-color: brown;
+    color: bisque;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body
+        {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box
+        {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+            transition: 1s all;
+            border-bottom: 5px solid blue;
+            border-radius: 2px;
+
+        }
+        .box:active
+        {
+            transform: skewX(60deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

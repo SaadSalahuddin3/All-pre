@@ -1,0 +1,199 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+body
+{
+    background-color: #dadada;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container
+{
+    height: 95vh;
+    width: 95vw;
+    /* background-color:blueviolet; */
+    
+}
+.row1
+{
+    height: 90px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+.menu
+{
+    flex: 1;
+    
+}
+.logoBox
+{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    
+}
+ul li 
+{
+  list-style: none;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ul li:hover
+{
+    border-bottom: 2px solid rgb(251, 251, 6);
+}
+ul
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width:80% ;
+}
+.row2
+{
+    display: flex;
+    background-color: white;
+    height: 450px;
+
+}
+.image
+{
+    flex: 1;
+    /* background-color: black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.image img
+{
+    width: 70%;
+    height: 80%;
+    box-shadow: 2px 2px 5px black;
+    transition: 0.7s all;
+}
+.image img:hover
+{
+    width: 75%;
+    height: 85%;
+}
+.contentBox
+{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: burlywood; */
+}
+span{
+    color: rgb(155, 223, 51);
+    font-weight: 900;
+}
+.cont2 .nov
+{
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+.cont2 h2
+{
+    font-size: 40px;
+    font-weight:200;
+    letter-spacing: 1px;
+}
+.cont2
+{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 10px;
+}
+.size
+{
+    display: flex;
+    width: 150px;
+    justify-content: space-between;
+    border: 2px solid black;
+    height: 30px;
+}
+.size .box:hover
+{
+    background-color: black;
+    color: white;
+}
+.box
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid black;
+    width: 200px;
+    height: 100%;
+}
+.btn
+{
+    width: 60%;
+    height: 45px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-evenly;
+}
+button
+{
+    width: 40%;
+}
+.btn1
+{
+    background-color: black;
+    color: white;
+    border: none;
+    width: 150px;
+}
+.btn2
+{
+    background-color: rgb(239, 235, 235);
+    font-weight: bold;
+    font-size: 12px;
+    border: none;
+    width: 150px;
+    margin-left:10px;
+}
+.last
+{
+ font-size: 10px;
+ color: grey;
+}
+.row3
+{
+    background-color: white;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.boxRow
+{
+    height: 100;
+    width: 85%;
+    border-top: 1px solid rgb(162, 157, 157);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxRow h3
+{
+    color: rgb(151, 146, 146);
+}

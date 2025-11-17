@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <style>
+            *
+            {
+                margin: 0px;
+                padding: 0px;
+                box-sizing: content-box;
+                font-family: Arial;
+            }
+            .container
+            {
+                width: 100vw;
+                height: 100vh;
+                background-color: #dadada;
+                display: flex;
+            }
+            .leftBox
+            {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            .leftBox h1
+            {
+                margin-left: 100px;
+                font-size: 80px;
+                color: rgb(24, 119, 242);
+                font-family: Arial;
+            }
+            .leftBox p
+            {
+                margin-left: 100px;
+                color: black;
+                font-size: 30px;
+                font-family: Arial, Helvetica, sans-serif;
+                width: 600px;
+            }
+            .rightBox
+            {
+                flex: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="leftBox">
+                <h1>Facebook</h1>
+                <p>Connect with the world around you with Facebook</p>
+            </div>
+            <div class="raightBox">
+                <div class="formBox">
+                <form action="">
+                    <input type="email" required placeholder="E-mail or Phone number" class="txtemail">
+                    <input type="password" required placeholder="Password" class="txtpassword">
+                    <button class="loginBtn" type="submit">Login</button>
+                    <a href="" class="forgetLink">Forget Password</a>
+                    <hr/>
+                    <button class="AccountBtn">Create a New Account</button>
+                </form>
+            </div>
+            </div>
+        </div>
+    </body>
+</html>

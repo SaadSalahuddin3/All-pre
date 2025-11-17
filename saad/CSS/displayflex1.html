@@ -1,0 +1,106 @@
+<html>
+
+<head>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            column-gap: 10px;
+            align-items: center;
+            height: 100vh;
+            justify-content: center
+        }
+
+        .box1 {
+            background-color: aqua;
+            width: 80%;
+            height: 180px;
+            border-radius: 10px;
+            position: relative;
+            top: -20px;
+            display: flex;
+            
+            
+        }
+
+        .box2 {
+            background-color: green;
+            width: 80%;
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+
+        }
+
+        .box3 {
+            background-color: burlywood;
+            width: 80%;
+            height: 200px;
+            position: relative;
+            border-radius: 10px;
+            bottom: -20px;
+            display: flex;
+        }
+
+       .image
+       {
+         flex:3;
+         /* background-color: violet; */
+       }
+        
+
+        .text 
+        {
+            flex: 7;
+            display: flex;
+            flex-direction: column;
+            /* background-color: brown; */
+            padding-left: 10px;
+            padding-top: 15px;
+            justify-content: space-around;
+            height: 80%;
+            
+        }
+        .btn
+        {
+            width: 30%;
+            background-color: transparent;
+            position: relative;
+            top: 10px;
+        }
+        .first
+        {
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1">
+            <div class="text">
+                <p class="first">100% nutural</p>
+                <h2> Fresh Smoothie & Summer juice </h2>
+                <p>Best selling summer juice with natural extract</p>
+                <button class="btn">shop now</button>
+            </div>
+            <div class="image"></div>
+        </div>
+        <div class="box2">
+            <div class="text"></div>
+            <div class="image"></div>
+        </div>
+        <div class="box3">
+            <div class="text"></div>
+            <div class="image"></div>
+        </div>
+    </div>
+</body>
+
+</html>

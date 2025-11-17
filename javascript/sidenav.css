@@ -1,0 +1,81 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+.container
+{
+    width: 100vw;
+    height: 100vh;
+    /* background-color:yellow; */
+    display: flex;
+}
+.sideBox
+{
+    
+    width: 20%;
+    height: 100%;
+    background-color: rgb(72, 72, 210);
+    position: relative;
+    margin-left: -20%;
+}
+.active
+{
+    margin-left:-20% ;
+}
+img
+{
+    border-radius: 100%;
+}
+
+.sideBox .userBox
+{
+    height: 30%;
+    text-align: center;
+    padding-top:20px ;
+    color: azure;
+}
+ul
+{
+    margin-top: 35px;   
+    height: 60%;
+    width: 100%;
+    /* background-color: red; */
+    display:flex ;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+ul li
+{
+
+    text-align: center;
+    text-decoration: none;
+   font-size: 20px;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li:hover
+{
+    
+    background-color: whitesmoke;
+    color: rgb(54, 54, 204); ;
+}
+.box
+{
+    flex: 8;
+    
+}
+.topBar
+{
+    background-color: cadetblue;
+    height: 8%;
+}
+.menuIcon
+{
+    align-self: center;
+    height: 30px;
+    width: 30px;
+}

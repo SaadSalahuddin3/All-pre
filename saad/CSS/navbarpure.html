@@ -1,0 +1,108 @@
+<html>
+
+<head>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: content-box;
+        }
+
+        .container {
+            width: 100%;
+            height: 400%;
+            background-color: #dadada;
+            
+        }
+
+        .row1 {
+            height: 60px;
+            background-color: green;
+            border-bottom: 4px solid orange;
+            justify-content: space-between;
+            position: fixed;
+            top: 20px;
+            width: 100%;
+            background-color: blue;
+        }
+
+        .row1 .logobox {
+            width: 200px;
+            height: 110px;
+            background-color: gray;
+            margin-left: 85px;
+            background-image: url(Images/01.jpg);
+            background-size: 100%;
+            background-repeat: no-repeat;
+        }
+
+        .row1 .nav {
+            width: 50%;
+            /* height: 100%; */
+            background-color: aqua;
+            position: relative;
+
+        }
+
+        .row1 .nav ul {
+            /* height: 100%; */
+            display: flex;
+            justify-content: space-around;
+            list-style: none;
+            align-items: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .row1 .nav ul li {
+            height: 60px;
+            line-height: 60px;
+            width: 100%;
+            text-align: center;
+            transition: 0.7s all;
+        }
+
+        .row1 .nav ul li :hover {
+            background-color: orange;
+        }
+
+        .row0 {
+            width: 100%;
+            height: 20px;
+            background-color: black;
+            position: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row0"></div>
+        <div class="row1">
+            <div class="logobox">
+
+            </div>
+            <div class="nav">
+                <ul>
+                    <li>Home</li>
+                    <li>About us</li>
+                    <li>Gallery</li>
+                    <li>Services</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+        </div>
+        <div class="row2">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum consequatur aperiam labore saepe voluptate
+            odio architecto optio, facere praesentium repellendus, temporibus, voluptatibus at impedit tenetur dolore
+            eum repudiandae! Fugiat maiores dolore omnis nihil maxime eveniet totam porro nobis quaerat? Eaque eius hic
+            veniam esse harum tempore inventore! Quis magnam eveniet nam possimus voluptates accusamus vitae minus nemo
+            dolore, nesciunt velit eum obcaecati iusto esse repellendus laudantium cupiditate minima. Natus placeat nam
+            soluta. Omnis eligendi distinctio vitae veniam esse tempora, corporis maiores dolore ducimus nostrum
+            consequuntur explicabo corrupti eveniet quibusdam optio magnam modi! Nesciunt incidunt atque maxime unde
+            necessitatibus quisquam assumenda.
+        </div>
+    </div>
+</body>
+
+</html>

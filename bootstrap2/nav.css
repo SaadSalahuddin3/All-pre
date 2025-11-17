@@ -1,0 +1,31 @@
+.colmmm
+{
+    background-color: olive;
+}
+.navRow
+{
+    background-color: olive;
+    font-size: 24px;
+}
+.nav-link
+{
+    color: white;
+}
+.active
+{
+    background-color: coral;
+    color: black;
+}
+button
+{
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0px 5px 10px;
+    align-self: center;
+    margin-top: 20px;
+    background-color: blueviolet;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

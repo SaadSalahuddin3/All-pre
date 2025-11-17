@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            background-color: #dadada;
+            height: 400vh;
+            width: 100vw;
+        }
+
+        .page1 {
+            height: 100vh;
+            width: 100vw;
+            background-color: aquamarine;
+        }
+
+        .page2 {
+            height: 100vh;
+            width: 100vw;
+            background-color: blueviolet;
+        }
+
+        .page3 {
+            height: 100vh;
+            width: 100vw;
+            background-color: orange;
+        }
+
+        .page4 {
+            height: 100vh;
+            width: 100vw;
+            background-color: crimson;
+        }
+
+        .page1 h1,
+        .page2 h1,
+        .page3 h1,
+        .page4 h1 {
+            text-align: center;
+            position: relative;
+            top: 110px;
+            font-size: 50px;
+
+        }
+
+        .page1 p,
+        .page2 p,
+        .page3 p,
+        .page4 p {
+            margin-top: 150px;
+            width: 90%;
+            margin-left: 5%;
+            text-align: justify;
+        }
+
+        .menu {
+            width: 100vw;
+            height: 100px;
+            background-color: burlywood;
+            position: sticky;
+            z-index: 9999999;
+            top: 10px;
+        }
+
+        .menu ul {
+            height: 100%;
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: brown;
+        }
+        .home1
+        {
+            /* margin-top: -200px; */
+            width: 30%;
+            height: 200px;
+            /* background-color: blanchedalmond; */
+            /* border: 4px solid yellow;  */
+
+        }
+        .home1 p
+        {
+            margin: 0px;
+        }
+        .page1 .row
+        {
+            display: flex;
+            position: relative;
+            top:200px;
+            justify-content: space-around;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="menu">
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="#Gallery">Gallery</a></li>
+                <li><a href="#About us">About us</a></li>
+            </ul>
+        </div>
+        <div class="page1" id="Home">
+            <h1>Homepage</h1>
+            <div class="row">
+                <div class="home1">
+                
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis
+                    quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab
+                    quasi voluptatum.</p>
+                </div>
+                <div class="home1">
+                
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis
+                    quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab
+                    quasi voluptatum.</p>
+                </div>
+                <div class="home1">
+                
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis
+                    quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab
+                    quasi voluptatum.</p>
+                </div>
+            </div>
+        </div>
+        <div class="page2" id="Contact">
+            <h1>Contact </h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab quasi voluptatum.</p>
+
+        </div>
+        <div class="page3" id="Gallery">
+            <h1>Gallery</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab quasi voluptatum.</p>
+
+        </div>
+        <div class="page4" id="About us">
+            <h1> About us </h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, fugit nemo officiis maxime blanditiis quisquam cum reprehenderit dignissimos magnam ex aliquid omnis! Aperiam rerum soluta dolorum! Amet ab quasi voluptatum.</p>
+
+        </div>
+    </div>
+</body>
+
+</html>
